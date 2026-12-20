@@ -1,4 +1,4 @@
-# 🚕 Ucab — Ride Booking Application
+# 🚕 Ucab — Online Cab Booking System
 
 > A full-stack MERN web application for booking rides online with real-time tracking, fare calculation, PDF receipts and role-based dashboards for Passengers, Drivers and Admins.
 
